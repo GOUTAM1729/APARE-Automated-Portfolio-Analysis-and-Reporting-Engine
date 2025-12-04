@@ -1,0 +1,13 @@
+{
+    "method": "simple_buy_hold",
+    "tickers": [
+        "('Close', 'AAPL')",
+        "('Close', 'MSFT')",
+        "('Close', 'TSLA')"
+    ],
+    "portfolio_initial_value": 1.4568233200433103,
+    "portfolio_final_value": 3.3574753558907786,
+    "portfolio_return": 1.3046551422522281,
+    "num_assets": 3,
+    "n_points": 1255
+}

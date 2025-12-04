@@ -1,0 +1,5 @@
+=== Portfolio Performance Report ===
+
+CAGR: 0.1825
+Sharpe: 8.6977
+MaxDrawdown: -0.1200
